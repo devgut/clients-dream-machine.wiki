@@ -1,9 +1,9 @@
 # General Tweaks
 
--  edit grammar/spelling  in forestry?
-- share icons | LINK
- - Need [photo  warning](http://www.dreamachine.co/) and maybe private policy in footer i.e.  dreamachine.co. Not sure where to put it. Maybe modal popup?
-- Dreamachine.co is my design and developed web app – what will be the best way to make this a sub domain with netlify  as: www.webapp.dreamachine.co 
+-  edit grammar/spelling  in forestry? (Will be able after integration)
+- share icons | LINK (+)
+ - Need [photo  warning](http://www.dreamachine.co/) and maybe private policy in footer i.e.  dreamachine.co. Not sure where to put it. Maybe modal popup? (Popup - no. I think, It can be placed at the footer)
+- Dreamachine.co is my design and developed web app – what will be the best way to make this a sub domain with netlify  as: www.webapp.dreamachine.co (+)
 - need to add this to menu bottom says webapp
 - smaller resolutions should have [white margins](https://www.dropbox.com/s/3pwtcv99cxzgcj9/Screenshot%202017-11-02%2018.27.31.png?dl=0)
 - text and images  need to be shown like the 1800 pixel up until iPhone. Responsive imagery and text.
